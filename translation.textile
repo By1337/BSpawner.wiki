@@ -4,3 +4,9 @@
 "message.yml":https://github.com/By1337/BSpawner/blob/main/src/main/resources/translation/English/message.yml
 "translation.yml":https://github.com/By1337/BSpawner/blob/main/src/main/resources/translation/English/translation.yml
 </details>
+<details>
+<summary>Russian</summary>
+"config.yml":https://github.com/By1337/BSpawner/blob/main/src/main/resources/config.yml
+"message.yml":https://github.com/By1337/BSpawner/blob/main/src/main/resources/message.yml
+"translation.yml":https://github.com/By1337/BSpawner/blob/main/src/main/resources/translation.yml
+</details>
