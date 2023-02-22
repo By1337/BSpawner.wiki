@@ -1,6 +1,6 @@
 Examples of using a custom model
 ```yaml
-##For a blocked task:##
+##For a blocked task##
 locked-tasks-material: DIAMOND_AXE
 nbt: '{CustomModelData:1234567}'
 ##For the task##
@@ -9,7 +9,7 @@ nbt: '{CustomModelData:1234567}'
         material: DIAMOND_AXE
         nbt: '{CustomModelData:1234567}'
         name: 'name'
-##for gui:##
+##for gui##
   close:
     material: DIAMOND_AXE
     nbt: '{CustomModelData:1234567}'
