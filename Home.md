@@ -1,4 +1,4 @@
-[custom heads](https://github.com/By1337/BSpawner/wiki/custom-heads)
+[custom heads & CustomModelData](https://github.com/By1337/BSpawner/wiki/custom-heads)
 
 [Translations](https://github.com/By1337/BSpawner/wiki/translation)
 
