@@ -2,4 +2,4 @@
 
 [Translations](https://github.com/By1337/BSpawner/wiki/translation)
 
-[123](https://github.com/By1337/BSpawner/wiki/gui)
+[gui](https://github.com/By1337/BSpawner/wiki/gui)
